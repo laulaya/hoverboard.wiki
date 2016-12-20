@@ -3,3 +3,8 @@ Hoverboard
 
 Para videos y fotos;
 http://mer1516laura.blogspot.com.es/2016/12/proyecto-final-hoverboard.html
+
+Tienda donde se compro todo el materia;
+http://www.electronicadeluis.com/
+https://www.facebook.com/Electr%C3%B3nica-de-Luis-145137292352631/
+
