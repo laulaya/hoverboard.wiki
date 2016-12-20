@@ -1,1 +1,0 @@
-![http://www.electronicadeluis.com/images/logoluis.png](http://www.electronicadeluis.com/images/logoluis.png)
